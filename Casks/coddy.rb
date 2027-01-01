@@ -1,9 +1,9 @@
 cask "coddy" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.5.73"
-  sha256 arm:   "d111f5ed107e076260d60a9af72719e8556eeeb23d7444dd3079348c05cffd85",
-         intel: "65b1398fb0673aa33523c6dc9f1cf090804d6a58153e5d67f95bff25b5680bc0"
+  version "1.5.74"
+  sha256 arm:   "1b1c97036933a0f64f30fd06d28a3d68b091ec47ac3c0650658456c1a7a35488",
+         intel: "50f3783a9a4e6de29f9763feac3052d09e51587d75acee94c7de5235118ebb4d"
 
   url "https://github.com/coddy-project/coddy-agent/releases/download/#{version}/coddy_#{version}_darwin_#{arch}.tar.gz"
   name "Coddy Agent"
